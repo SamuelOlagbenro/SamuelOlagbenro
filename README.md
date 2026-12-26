@@ -7,17 +7,10 @@
 
 I build end-to-end machine learning systems and AI-powered applications that turn data into actionable insights and intelligent solutions.
 
-Core Specializations: Machine Learning • Deep Learning • Predictive Analytics • Generative AI • RAG • Agentic AI
-
-What I Build
-
-* Machine Learning Systems: Predictive modeling, classification, anomaly detection, and predictive maintenance.
-* Generative AI Applications: Retrieval-Augmented Generation (RAG), semantic search, and LLM-powered applications.
-* Agentic AI Systems: Tool-using agents, stateful workflows, and multi-agent orchestration.
-* Data Science Solutions: Data preprocessing, exploratory analysis, feature engineering, model evaluation, and visualization.
+Core Specializations: Data Science  • Machine Learning • Deep Learning • Predictive Analytics • Generative AI • RAG • Agentic AI
 
 
-AI Platforms: IBM watsonx.ai
+AI Platforms: IBM watsonx.ai, OpenAI API, AWS SageMaker AI, Azure AI Foundry, Hugging Face 
 
  Certifications & Professional Development
 
